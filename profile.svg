@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title">
+  <title id="title">hyw1RTO · C# и Python</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0b1626"/>
+      <stop offset="1" stop-color="#122b43"/>
+    </linearGradient>
+    <linearGradient id="face" x2="1" y2="1">
+      <stop stop-color="#225565"/>
+      <stop offset="1" stop-color="#0f3948"/>
+    </linearGradient>
+    <pattern id="grid" width="90" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 0 90 42M0 42 90 0" fill="none" stroke="#88d5ed" stroke-opacity=".13" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".3" stop-color="white" stop-opacity="0"/>
+      <stop offset=".76" stop-color="white"/>
+    </linearGradient>
+    <mask id="mesh">
+      <rect width="1000" height="210" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <rect width="1000" height="210" rx="16" fill="url(#background)"/>
+  <rect width="1000" height="210" rx="16" fill="url(#grid)" mask="url(#mesh)"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+    <text x="54" y="106" font-size="75" letter-spacing="-3" font-weight="700" fill="#f1f7fe">hyw1RTO</text>
+    <text x="58" y="161" font-size="29" font-weight="bold" fill="#70efce">C#<tspan x="109" fill="#809bb3">/</tspan><tspan x="142" fill="#9ccaff">Python</tspan></text>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#679df1" stroke-width="1.5">
+      <path d="M495 147 585 105 675 147 765 105 855 147 945 105"/>
+      <path d="M540 42 720 126 900 42" stroke="#5dddc6"/>
+    </g>
+    <g fill="#91bdfb">
+      <circle cx="495" cy="147" r="4"/>
+      <circle cx="585" cy="105" r="4"/>
+      <circle cx="945" cy="105" r="4"/>
+    </g>
+    <g fill="#76f1cf">
+      <circle cx="540" cy="42" r="4"/>
+      <circle cx="900" cy="42" r="4"/>
+    </g>
+    <g stroke-width="2">
+      <path d="M610 132 720 81 830 132 720 183Z" fill="#132f53" stroke="#6597f2"/>
+      <path d="M610 104 720 53 830 104 720 155Z" fill="#16405a" stroke="#73b9fa"/>
+      <path d="M610 76 720 25 830 76 720 127Z" fill="url(#face)" stroke="#6feacb"/>
+    </g>
+    <path d="M696 64 671 76 696 88M744 64 769 76 744 88M733 56 707 96" stroke="#a2ffe1" stroke-width="6"/>
+  </g>
+</svg>
